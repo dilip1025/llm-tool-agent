@@ -1,0 +1,6 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pydantic>=2.6
+langchain-core>=0.3
+langchain-openai>=0.2
+# Optional: pip install langchain-anthropic   (for LLM_PROVIDER=anthropic)

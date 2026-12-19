@@ -1,0 +1,18 @@
+[project]
+name = "llm-tool-agent"
+version = "1.0.0"
+description = "LangChain tool-calling customer-support agent served with FastAPI"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E501", "B905"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["tests"]
